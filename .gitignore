@@ -1,0 +1,28 @@
+# Ignore everything by default
+/*
+
+# Keep project documentation
+!/README.md
+!/.gitignore
+
+# Keep custom WordPress theme
+!/wp-content/
+!/wp-content/themes/
+!/wp-content/themes/online-magazine/
+!/wp-content/themes/online-magazine/**
+
+# Sensitive configuration files
+wp-config.php
+wp-config-*.php
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo

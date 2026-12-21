@@ -1,0 +1,73 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"archive-page site-container","layout":{"type":"constrained"}} -->
+<main class="wp-block-group archive-page site-container">
+
+    <!-- wp:group {"className":"archive-heading","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group archive-heading">
+
+        <!-- wp:paragraph {"className":"section-label"} -->
+        <p class="section-label">Публікації</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:query-title {"type":"archive","showPrefix":false,"className":"archive-title"} /-->
+
+        <!-- wp:term-description {"className":"archive-description"} /-->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:query {"queryId":4,"query":{"inherit":true},"className":"archive-query"} -->
+    <div class="wp-block-query archive-query">
+
+        <!-- wp:post-template {"className":"articles-grid"} -->
+
+            <!-- wp:group {"className":"article-card","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group article-card">
+
+                <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","scale":"cover","className":"article-card__image"} /-->
+
+                <!-- wp:group {"className":"article-card__content","layout":{"type":"constrained"}} -->
+                <div class="wp-block-group article-card__content">
+
+                    <!-- wp:post-terms {"term":"category","className":"article-category"} /-->
+
+                    <!-- wp:post-title {"level":2,"isLink":true,"className":"article-card__title"} /-->
+
+                    <!-- wp:post-excerpt {"excerptLength":22,"className":"article-card__excerpt"} /-->
+
+                    <!-- wp:post-date {"format":"j F Y","className":"article-date"} /-->
+
+                </div>
+                <!-- /wp:group -->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:post-template -->
+
+        <!-- wp:query-no-results -->
+            <!-- wp:paragraph -->
+            <p>Публікацій поки немає.</p>
+            <!-- /wp:paragraph -->
+        <!-- /wp:query-no-results -->
+
+        <!-- wp:group {"className":"archive-pagination","layout":{"type":"flex","justifyContent":"center"}} -->
+        <div class="wp-block-group archive-pagination">
+
+            <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+                <!-- wp:query-pagination-previous {"label":"← Назад"} /-->
+                <!-- wp:query-pagination-numbers /-->
+                <!-- wp:query-pagination-next {"label":"Далі →"} /-->
+            <!-- /wp:query-pagination -->
+
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

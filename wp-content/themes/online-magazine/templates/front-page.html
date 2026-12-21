@@ -1,0 +1,139 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"site-main homepage","layout":{"type":"constrained"}} -->
+<main class="wp-block-group site-main homepage">
+
+    <!-- FEATURED STORY -->
+
+    <!-- wp:group {"className":"site-container featured-section","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group site-container featured-section">
+
+        <!-- wp:group {"className":"section-heading","layout":{"type":"flex","justifyContent":"space-between","verticalAlignment":"center"}} -->
+        <div class="wp-block-group section-heading">
+
+            <!-- wp:heading {"level":2,"className":"section-title"} -->
+            <h2 class="wp-block-heading section-title">Головна історія</h2>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"className":"section-label"} -->
+            <p class="section-label">Вибір редакції</p>
+            <!-- /wp:paragraph -->
+
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:query {"queryId":10,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"layout":{"type":"default"}} -->
+        <div class="wp-block-query">
+
+            <!-- wp:post-template -->
+
+                <!-- wp:group {"className":"featured-story","layout":{"type":"default"}} -->
+                <div class="wp-block-group featured-story">
+
+                    <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","sizeSlug":"full","className":"featured-story__image"} /-->
+
+                    <!-- wp:group {"className":"featured-story__content","layout":{"type":"constrained"}} -->
+                    <div class="wp-block-group featured-story__content">
+
+                        <!-- wp:post-terms {"term":"category","className":"article-category"} /-->
+
+                        <!-- wp:post-title {"isLink":true,"level":1,"className":"featured-story__title"} /-->
+
+                        <!-- wp:post-excerpt {"excerptLength":28,"moreText":"","className":"featured-story__excerpt"} /-->
+
+                        <!-- wp:post-date {"format":"j F Y","className":"article-date"} /-->
+
+                    </div>
+                    <!-- /wp:group -->
+
+                </div>
+                <!-- /wp:group -->
+
+            <!-- /wp:post-template -->
+
+        </div>
+        <!-- /wp:query -->
+
+    </div>
+    <!-- /wp:group -->
+
+
+    <!-- LATEST STORIES -->
+
+    <!-- wp:group {"className":"site-container latest-section","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group site-container latest-section">
+
+        <!-- wp:group {"className":"section-heading","layout":{"type":"flex","justifyContent":"space-between","verticalAlignment":"center"}} -->
+        <div class="wp-block-group section-heading">
+
+            <!-- wp:heading {"level":2,"className":"section-title"} -->
+            <h2 class="wp-block-heading section-title">Останні публікації</h2>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"className":"section-label"} -->
+            <p class="section-label">Свіжі матеріали журналу</p>
+            <!-- /wp:paragraph -->
+
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:query {"queryId":11,"query":{"perPage":6,"pages":0,"offset":1,"postType":"post","order":"desc","orderBy":"date","inherit":false},"layout":{"type":"default"}} -->
+        <div class="wp-block-query">
+
+            <!-- wp:post-template {"className":"articles-grid","layout":{"type":"grid","columnCount":3}} -->
+
+                <!-- wp:group {"className":"article-card","layout":{"type":"constrained"}} -->
+                <div class="wp-block-group article-card">
+
+                    <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","sizeSlug":"large","className":"article-card__image"} /-->
+
+                    <!-- wp:group {"className":"article-card__content","layout":{"type":"constrained"}} -->
+                    <div class="wp-block-group article-card__content">
+
+                        <!-- wp:post-terms {"term":"category","className":"article-category"} /-->
+
+                        <!-- wp:post-title {"isLink":true,"level":3,"className":"article-card__title"} /-->
+
+                        <!-- wp:post-excerpt {"excerptLength":18,"moreText":"","className":"article-card__excerpt"} /-->
+
+                        <!-- wp:post-date {"format":"j F Y","className":"article-date"} /-->
+
+                    </div>
+                    <!-- /wp:group -->
+
+                </div>
+                <!-- /wp:group -->
+
+            <!-- /wp:post-template -->
+
+        </div>
+        <!-- /wp:query -->
+
+    </div>
+    <!-- /wp:group -->
+
+
+    <!-- EXPLORE TOPICS -->
+
+    <!-- wp:group {"className":"topics-section","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group topics-section">
+
+        <!-- wp:group {"className":"site-container","layout":{"type":"constrained"}} -->
+        <div class="wp-block-group site-container">
+
+            <!-- wp:heading {"level":2,"className":"section-title"} -->
+            <h2 class="wp-block-heading section-title">Досліджуйте теми</h2>
+            <!-- /wp:heading -->
+
+            <!-- wp:categories {"showHierarchy":false,"showPostCounts":false,"className":"topics-list"} /-->
+
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

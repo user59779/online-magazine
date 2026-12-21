@@ -1,0 +1,77 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"archive-page site-container news-page","layout":{"type":"constrained"}} -->
+<main class="wp-block-group archive-page site-container news-page">
+
+    <!-- wp:group {"className":"archive-heading","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group archive-heading">
+
+        <!-- wp:paragraph {"className":"section-label"} -->
+        <p class="section-label">Online Magazine</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:heading {"level":1,"className":"archive-title"} -->
+        <h1 class="wp-block-heading archive-title">Останні новини</h1>
+        <!-- /wp:heading -->
+
+        <!-- wp:paragraph {"className":"archive-description"} -->
+        <p class="archive-description">Найсвіжіші матеріали про технології, бізнес, науку та культуру.</p>
+        <!-- /wp:paragraph -->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:query {"queryId":4,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date"},"className":"archive-query"} -->
+    <div class="wp-block-query archive-query">
+
+        <!-- wp:post-template {"className":"articles-grid"} -->
+
+            <!-- wp:group {"className":"article-card","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group article-card">
+
+                <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","scale":"cover","className":"article-card__image"} /-->
+
+                <!-- wp:group {"className":"article-card__content","layout":{"type":"constrained"}} -->
+                <div class="wp-block-group article-card__content">
+
+                    <!-- wp:post-terms {"term":"category","className":"article-category"} /-->
+
+                    <!-- wp:post-title {"level":2,"isLink":true,"className":"article-card__title"} /-->
+
+                    <!-- wp:post-excerpt {"excerptLength":22,"className":"article-card__excerpt"} /-->
+
+                    <!-- wp:post-date {"format":"j F Y","className":"article-date"} /-->
+
+                </div>
+                <!-- /wp:group -->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:post-template -->
+
+        <!-- wp:query-no-results -->
+            <!-- wp:paragraph -->
+            <p>Поки немає опублікованих новин.</p>
+            <!-- /wp:paragraph -->
+        <!-- /wp:query-no-results -->
+
+        <!-- wp:group {"className":"archive-pagination","layout":{"type":"flex","justifyContent":"center"}} -->
+        <div class="wp-block-group archive-pagination">
+
+            <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+                <!-- wp:query-pagination-previous {"label":"← Назад"} /-->
+                <!-- wp:query-pagination-numbers /-->
+                <!-- wp:query-pagination-next {"label":"Далі →"} /-->
+            <!-- /wp:query-pagination -->
+
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

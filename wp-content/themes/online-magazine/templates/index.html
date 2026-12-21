@@ -1,0 +1,53 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"site-main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group site-main">
+
+    <!-- wp:group {"className":"site-container","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group site-container">
+
+        <!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"layout":{"type":"default"}} -->
+        <div class="wp-block-query">
+
+            <!-- wp:post-template {"layout":{"type":"default"}} -->
+
+                <!-- wp:group {"style":{"spacing":{"blockGap":"0.75rem","padding":{"top":"1.5rem","bottom":"1.5rem"}}},"layout":{"type":"constrained"}} -->
+                <div class="wp-block-group">
+
+                    <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","sizeSlug":"large"} /-->
+
+                    <!-- wp:post-terms {"term":"category"} /-->
+
+                    <!-- wp:post-title {"isLink":true,"level":2} /-->
+
+                    <!-- wp:post-excerpt {"moreText":"Читати далі"} /-->
+
+                    <!-- wp:post-date /-->
+
+                </div>
+                <!-- /wp:group -->
+
+            <!-- /wp:post-template -->
+
+            <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+                <!-- wp:query-pagination-previous /-->
+                <!-- wp:query-pagination-numbers /-->
+                <!-- wp:query-pagination-next /-->
+            <!-- /wp:query-pagination -->
+
+            <!-- wp:query-no-results -->
+                <!-- wp:paragraph -->
+                <p>Публікацій поки немає.</p>
+                <!-- /wp:paragraph -->
+            <!-- /wp:query-no-results -->
+
+        </div>
+        <!-- /wp:query -->
+
+    </div>
+    <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

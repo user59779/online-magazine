@@ -1,0 +1,85 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"search-page site-container","layout":{"type":"constrained"}} -->
+<main class="wp-block-group search-page site-container">
+
+    <!-- wp:group {"className":"search-heading","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group search-heading">
+
+        <!-- wp:paragraph {"className":"section-label"} -->
+        <p class="section-label">Пошук по журналу</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:query-title {"type":"search","className":"search-title"} /-->
+
+        <!-- wp:search {"label":"Пошук статей","showLabel":false,"placeholder":"Введіть назву або ключове слово...","buttonText":"Шукати","buttonUseIcon":false,"className":"search-page__form"} /-->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:query {"queryId":5,"query":{"inherit":true},"className":"search-results"} -->
+    <div class="wp-block-query search-results">
+
+        <!-- wp:post-template {"className":"articles-grid"} -->
+
+            <!-- wp:group {"className":"article-card","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group article-card">
+
+                <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","scale":"cover","className":"article-card__image"} /-->
+
+                <!-- wp:group {"className":"article-card__content","layout":{"type":"constrained"}} -->
+                <div class="wp-block-group article-card__content">
+
+                    <!-- wp:post-terms {"term":"category","className":"article-category"} /-->
+
+                    <!-- wp:post-title {"level":2,"isLink":true,"className":"article-card__title"} /-->
+
+                    <!-- wp:post-excerpt {"excerptLength":22,"className":"article-card__excerpt"} /-->
+
+                    <!-- wp:post-date {"format":"j F Y","className":"article-date"} /-->
+
+                </div>
+                <!-- /wp:group -->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:post-template -->
+
+        <!-- wp:query-no-results -->
+            <!-- wp:group {"className":"search-no-results","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group search-no-results">
+
+                <!-- wp:heading {"level":2} -->
+                <h2 class="wp-block-heading">Нічого не знайдено</h2>
+                <!-- /wp:heading -->
+
+                <!-- wp:paragraph -->
+                <p>На жаль, за вашим запитом статей не знайдено. Спробуйте інші ключові слова.</p>
+                <!-- /wp:paragraph -->
+
+                <!-- wp:search {"label":"Пошук статей","showLabel":false,"placeholder":"Спробуйте інший запит...","buttonText":"Шукати"} /-->
+
+            </div>
+            <!-- /wp:group -->
+        <!-- /wp:query-no-results -->
+
+        <!-- wp:group {"className":"archive-pagination","layout":{"type":"flex","justifyContent":"center"}} -->
+        <div class="wp-block-group archive-pagination">
+
+            <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+                <!-- wp:query-pagination-previous {"label":"← Назад"} /-->
+                <!-- wp:query-pagination-numbers /-->
+                <!-- wp:query-pagination-next {"label":"Далі →"} /-->
+            <!-- /wp:query-pagination -->
+
+        </div>
+        <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
